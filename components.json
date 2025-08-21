@@ -1,0 +1,827 @@
+[
+  {
+    "category": "Passive",
+    "subcategory": "Resistor",
+    "component_name": "Metal Film Resistor 1/4W",
+    "alt_names": "Carbon Film Resistor",
+    "description": "Fixed-value resistor used to limit current and set bias points.",
+    "key_params": {
+      "resistance_ohm": "1k",
+      "tolerance_pct": 1,
+      "tempco_ppm_per_C": 100
+    },
+    "common_values": "E24: 10Ω–1MΩ",
+    "package_types": "Axial TH; 0603/0805/1206 SMT",
+    "pin_count": 2,
+    "mounting": "TH/SMT",
+    "polarity": "No",
+    "typical_ratings": "0.25W, 200V",
+    "typical_uses": "Voltage dividers, pull-ups, current limiting",
+    "example_parts": "Yageo MFR-25; Vishay MRS25",
+    "manufacturers": "Yageo; Vishay; Panasonic"
+  },
+  {
+    "category": "Passive",
+    "subcategory": "Capacitor-MLCC",
+    "component_name": "MLCC X7R 100nF",
+    "alt_names": "0.1uF",
+    "description": "Multilayer ceramic capacitor for decoupling and filtering.",
+    "key_params": {
+      "capacitance_F": "100nF",
+      "dielectric": "X7R",
+      "voltage_V": 50
+    },
+    "common_values": "1nF–10µF",
+    "package_types": "0402/0603/0805",
+    "pin_count": 2,
+    "mounting": "SMT",
+    "polarity": "Yes (marking often none)",
+    "typical_uses": "Bypass/decoupling near ICs",
+    "example_parts": "Murata GRM188R71H104KA93",
+    "manufacturers": "Murata; Samsung; TDK"
+  },
+  {
+    "category": "Passive",
+    "subcategory": "Inductor",
+    "component_name": "Power Inductor 10µH",
+    "description": "Stores energy in magnetic field; used in filters and DC-DC converters.",
+    "key_params": {
+      "inductance_H": "10uH",
+      "Isat_A": 2.5,
+      "DCR_ohm": 0.08
+    },
+    "common_values": "1µH–1mH",
+    "package_types": "Shielded SMT, Drum Core",
+    "pin_count": 2,
+    "mounting": "SMT/TH",
+    "typical_uses": "Buck/boost converters, LC filters",
+    "example_parts": "Coilcraft MSS1048-103",
+    "manufacturers": "Coilcraft; Wurth; Bourns"
+  },
+  {
+    "category": "Passive",
+    "subcategory": "Crystal Oscillator",
+    "component_name": "Quartz Crystal 16MHz",
+    "alt_names": "HC-49/U",
+    "description": "Resonator providing precise reference frequency for clocks.",
+    "key_params": {
+      "frequency_MHz": 16,
+      "load_cap_pF": 18,
+      "ESR_ohm": 60
+    },
+    "common_values": "8–40 MHz common",
+    "package_types": "HC-49; SMD 3225/2520",
+    "pin_count": 2,
+    "mounting": "TH/SMT",
+    "typical_uses": "Microcontroller clock source",
+    "example_parts": "ECS-160-18-5PX-TR",
+    "manufacturers": "ECS; Abracon; Citizen"
+  },
+  {
+    "category": "Semiconductor",
+    "subcategory": "Diode",
+    "component_name": "1N4148 Switching Diode",
+    "alt_names": "Small Signal Diode",
+    "description": "Fast-switching diode for signal paths and clamps.",
+    "key_params": {
+      "Vf_V": 0.7,
+      "trr_ns": 4
+    },
+    "package_types": "DO-35; SOD-123",
+    "pin_count": 2,
+    "mounting": "TH/SMT",
+    "polarity": "Yes (Anode/Cathode)",
+    "typical_ratings": "100V, 150mA",
+    "typical_uses": "Logic-level switching, clamps, OR-ing",
+    "example_parts": "1N4148; MMSD4148",
+    "manufacturers": "ON Semi; Nexperia; Vishay"
+  },
+  {
+    "category": "Semiconductor",
+    "subcategory": "Zener Diode",
+    "component_name": "BZX55C 5.1V",
+    "description": "Provides reference/clamping at specified Zener voltage.",
+    "key_params": {
+      "Vz_V": 5.1,
+      "Ptot_W": 0.5
+    },
+    "common_values": "3.3–56V",
+    "package_types": "DO-35; SOD-123",
+    "pin_count": 2,
+    "mounting": "TH/SMT",
+    "polarity": "Yes",
+    "typical_uses": "Voltage references, protection, shunts",
+    "example_parts": "BZX55C5V1",
+    "manufacturers": "Vishay; Diodes Inc."
+  },
+  {
+    "category": "Semiconductor",
+    "subcategory": "BJT",
+    "component_name": "2N3904 NPN",
+    "description": "General-purpose NPN transistor for amplification/switching.",
+    "key_params": {
+      "Vceo_V": 40,
+      "Ic_A": 0.2,
+      "hFE": "100@10mA"
+    },
+    "package_types": "TO-92; SOT-23",
+    "pin_count": 3,
+    "mounting": "TH/SMT",
+    "polarity": "Yes",
+    "typical_uses": "Low-current switches, amplifiers",
+    "example_parts": "2N3904; BC547",
+    "manufacturers": "ON Semi; Nexperia"
+  },
+  {
+    "category": "Semiconductor",
+    "subcategory": "MOSFET",
+    "component_name": "IRLZ44N Logic-Level N-MOSFET",
+    "description": "Low-Rds(on) power MOSFET for switching loads.",
+    "key_params": {
+      "Vds_V": 55,
+      "Id_A": 47,
+      "Rds_on_mohm": 22,
+      "Vgs_th_V": 1.8
+    },
+    "package_types": "TO-220; DPAK",
+    "pin_count": 3,
+    "mounting": "TH/SMT",
+    "polarity": "Yes",
+    "typical_uses": "Motor/LED/PSU switching, H-bridges",
+    "example_parts": "IRLZ44N; AOZ equivalents",
+    "manufacturers": "Infineon; Vishay; AOS"
+  },
+  {
+    "category": "Semiconductor",
+    "subcategory": "Op-Amp",
+    "component_name": "LM358 Dual Op-Amp",
+    "description": "General-purpose dual operational amplifier.",
+    "key_params": {
+      "supply_V": "3–32",
+      "gbw_MHz": 1,
+      "slew_Vus": 0.3
+    },
+    "package_types": "SOIC-8; DIP-8; TSSOP-8",
+    "pin_count": 8,
+    "mounting": "TH/SMT",
+    "typical_uses": "Filters, buffers, sensors",
+    "example_parts": "LM358; TL072 (alt)",
+    "manufacturers": "TI; ST; Onsemi"
+  },
+  {
+    "category": "Semiconductor",
+    "subcategory": "Microcontroller",
+    "component_name": "STM32F103C8T6",
+    "alt_names": "Blue Pill",
+    "description": "32-bit ARM Cortex-M3 MCU with peripherals and flash.",
+    "key_params": {
+      "flash_kB": 64,
+      "sram_kB": 20,
+      "max_clock_MHz": 72
+    },
+    "package_types": "LQFP-48; QFN-48",
+    "pin_count": 48,
+    "mounting": "SMT",
+    "typical_uses": "Embedded control, hobby boards",
+    "example_parts": "STM32F103C8T6",
+    "manufacturers": "STMicroelectronics"
+  },
+  {
+    "category": "Semiconductor",
+    "subcategory": "FPGA",
+    "component_name": "Xilinx Artix-7 XC7A35T",
+    "description": "Field-Programmable Gate Array for custom logic designs.",
+    "key_params": {
+      "logic_cells": 33280,
+      "dsp_slices": 90,
+      "block_ram_kb": 1800
+    },
+    "package_types": "FGG484, CSG324",
+    "pin_count": 324,
+    "mounting": "SMT",
+    "typical_uses": "High-speed logic, DSP, interfaces",
+    "example_parts": "XC7A35T-1CSG324C",
+    "manufacturers": "AMD (Xilinx)"
+  },
+  {
+    "category": "Sensor",
+    "subcategory": "Accelerometer",
+    "component_name": "ADXL345",
+    "description": "3-axis accelerometer for motion sensing.",
+    "key_params": {
+      "range_g": "±2/±4/±8/±16",
+      "resolution_bits": 13,
+      "odr_Hz": "0.1–3200"
+    },
+    "package_types": "LGA-14",
+    "pin_count": 14,
+    "mounting": "SMT",
+    "interfaces": "I2C/SPI",
+    "typical_uses": "Wearables, tilt, vibration",
+    "example_parts": "ADXL345BCCZ",
+    "manufacturers": "Analog Devices"
+  },
+  {
+    "category": "Sensor",
+    "subcategory": "Temperature Sensor",
+    "component_name": "LM35",
+    "description": "Analog temperature sensor with 10mV/°C output.",
+    "key_params": {
+      "accuracy_C": "±0.5@25°C"
+    },
+    "package_types": "TO-92; SOIC-8",
+    "pin_count": 3,
+    "mounting": "TH/SMT",
+    "typical_uses": "Thermometers, thermal control",
+    "example_parts": "LM35DZ",
+    "manufacturers": "TI"
+  },
+  {
+    "category": "Sensor",
+    "subcategory": "Hall-Effect Sensor",
+    "component_name": "A3144",
+    "description": "Digital hall-effect switch for magnetic field detection.",
+    "key_params": {
+      "operate_gauss": 175
+    },
+    "package_types": "TO-92",
+    "pin_count": 3,
+    "mounting": "TH",
+    "typical_uses": "Speed sensing, proximity",
+    "example_parts": "A3144",
+    "manufacturers": "Allegro (legacy), clones"
+  },
+  {
+    "category": "RF",
+    "subcategory": "RF Connector",
+    "component_name": "SMA Female Panel Mount",
+    "description": "Coaxial connector for RF up to GHz range.",
+    "key_params": {
+      "impedance_ohm": 50,
+      "freq_GHz": "0–18"
+    },
+    "package_types": "Panel Mount; Edge Mount",
+    "mounting": "Panel/PCB",
+    "polarity": "Yes (center pin)",
+    "typical_uses": "Antennas, test gear",
+    "example_parts": "SMA-Jack",
+    "manufacturers": "Amphenol; TE Connectivity"
+  },
+  {
+    "category": "RF",
+    "subcategory": "Antenna",
+    "component_name": "2.4GHz PCB Antenna",
+    "description": "Compact antenna for Wi-Fi/BLE/2.4GHz ISM.",
+    "key_params": {
+      "freq_GHz": 2.4,
+      "VSWR": "<2:1",
+      "gain_dBi": 2
+    },
+    "package_types": "PCB/Chip Antenna",
+    "mounting": "PCB/SMT",
+    "typical_uses": "IoT, BLE, Wi-Fi",
+    "example_parts": "Johanson 2450AT43B100",
+    "manufacturers": "Johanson; Laird; Taoglas"
+  },
+  {
+    "category": "Optoelectronic",
+    "subcategory": "LED",
+    "component_name": "5mm Red LED",
+    "description": "Light-emitting diode for indicators.",
+    "key_params": {
+      "wavelength_nm": 630,
+      "If_mA": 20
+    },
+    "package_types": "5mm TH; 0603/0805 SMT",
+    "pin_count": 2,
+    "mounting": "TH/SMT",
+    "polarity": "Yes (Anode/Cathode)",
+    "typical_uses": "Indicators, displays",
+    "example_parts": "HLMP-3301; generic 5mm red",
+    "manufacturers": "Everlight; Kingbright; Lite-On"
+  },
+  {
+    "category": "Optoelectronic",
+    "subcategory": "Photodiode",
+    "component_name": "BPW34",
+    "description": "Silicon photodiode for light sensing.",
+    "key_params": {
+      "sensitivity_A_W": 0.62,
+      "active_area_mm2": 7.5
+    },
+    "package_types": "THT; SMD",
+    "pin_count": 2,
+    "mounting": "TH/SMT",
+    "typical_uses": "Light meters, pulse oximetry, solar",
+    "example_parts": "BPW34",
+    "manufacturers": "Vishay"
+  },
+  {
+    "category": "Optoelectronic",
+    "subcategory": "Optocoupler",
+    "component_name": "PC817",
+    "description": "LED-phototransistor isolator for signal isolation.",
+    "key_params": {
+      "CTR_pct": "50–600",
+      "Viso_V": 5000
+    },
+    "package_types": "DIP-4; SOP-4",
+    "pin_count": 4,
+    "mounting": "TH/SMT",
+    "typical_uses": "Isolation, noise immunity",
+    "example_parts": "PC817X",
+    "manufacturers": "Sharp, Everlight etc."
+  },
+  {
+    "category": "Power",
+    "subcategory": "DC-DC Buck Converter IC",
+    "component_name": "LM2596",
+    "description": "Step-down regulator IC for simple buck converters.",
+    "key_params": {
+      "Vin_V": "4–40",
+      "Vout_V": "1.2–37",
+      "Iout_A": 3
+    },
+    "package_types": "TO-263; Module",
+    "pin_count": 5,
+    "mounting": "SMT/Module",
+    "typical_uses": "Power supplies, battery devices",
+    "example_parts": "LM2596S-ADJ",
+    "manufacturers": "TI; clones"
+  },
+  {
+    "category": "Power",
+    "subcategory": "LDO Regulator",
+    "component_name": "AMS1117-3.3",
+    "description": "Linear regulator providing 3.3V output.",
+    "key_params": {
+      "Vin_V": "4.5–15",
+      "Vout_V": 3.3,
+      "Iout_A": 1
+    },
+    "package_types": "SOT-223",
+    "pin_count": 3,
+    "mounting": "SMT",
+    "typical_uses": "3.3V rails for logic",
+    "example_parts": "AMS1117-3.3",
+    "manufacturers": "Advanced Monolithic; many vendors"
+  },
+  {
+    "category": "Protection",
+    "subcategory": "TVS Diode",
+    "component_name": "SMBJ15A",
+    "description": "Transient Voltage Suppressor that clamps surge/ESD to protect circuits.",
+    "key_params": {
+      "Vwm_V": 15,
+      "Vbr_V": "16.7–18.5",
+      "Pppm_kW": 0.6
+    },
+    "package_types": "SMBJ",
+    "pin_count": 2,
+    "mounting": "SMT",
+    "polarity": "Yes",
+    "typical_uses": "ESD/surge protection",
+    "example_parts": "SMBJ15A",
+    "manufacturers": "Littelfuse; Vishay; Bourns"
+  },
+  {
+    "category": "Protection",
+    "subcategory": "Fuse",
+    "component_name": "Cartridge Fuse 1A Slow-Blow",
+    "description": "Overcurrent protection device that opens when current exceeds rating.",
+    "key_params": {
+      "I_rating_A": 1
+    },
+    "package_types": "5x20mm; 3.6x10mm; 1206 SMT",
+    "pin_count": 2,
+    "mounting": "TH/SMT",
+    "typical_uses": "Mains/front-end protection",
+    "example_parts": "Littelfuse 0217001.MXEP",
+    "manufacturers": "Littelfuse; Bel Fuse"
+  },
+  {
+    "category": "Interconnect",
+    "subcategory": "USB Connector",
+    "component_name": "USB Type-C Receptacle",
+    "description": "24-pin reversible USB-C connector supporting power and data.",
+    "key_params": {
+      "pins": 24,
+      "current_A": "1.5–5",
+      "usb_spec": "USB 2.0–USB4"
+    },
+    "package_types": "SMT Mid-mount; Through-hole",
+    "pin_count": 24,
+    "mounting": "SMT/TH",
+    "polarity": "Yes (Vconn/Vbus polarity)",
+    "typical_uses": "Charging, data, PD",
+    "example_parts": "JAE DX07; Amphenol 12401610E4#2A",
+    "manufacturers": "JAE; Amphenol; TE"
+  },
+  {
+    "category": "Electromechanical",
+    "subcategory": "Relay",
+    "component_name": "SRD-05VDC-SL-C Songle 5V Relay",
+    "description": "Electromechanical switch for isolating loads.",
+    "key_params": {
+      "coil_V": 5,
+      "contact_A": 10,
+      "contact_form": "SPDT"
+    },
+    "package_types": "THT",
+    "pin_count": 5,
+    "mounting": "TH",
+    "typical_uses": "Home automation, motor control",
+    "example_parts": "SRD-05VDC-SL-C",
+    "manufacturers": "Songle; Omron; TE"
+  },
+  {
+    "category": "Electromechanical",
+    "subcategory": "Tactile Switch",
+    "component_name": "6x6mm Tact Switch",
+    "description": "Momentary push-button tactile switch.",
+    "key_params": {
+      "travel_mm": 0.25,
+      "actuation_force_gf": 160
+    },
+    "package_types": "TH; SMT",
+    "pin_count": 4,
+    "mounting": "TH/SMT",
+    "typical_uses": "User input on PCBs",
+    "example_parts": "TS-1109; EVQ",
+    "manufacturers": "ALPS; Panasonic; generic"
+  },
+  {
+    "category": "Timing",
+    "subcategory": "TCXO",
+    "component_name": "10MHz TCXO",
+    "description": "Temperature-compensated crystal oscillator with tight stability.",
+    "key_params": {
+      "freq_MHz": 10,
+      "stability_ppm": 0.5
+    },
+    "package_types": "SMD 3225",
+    "pin_count": 4,
+    "mounting": "SMT",
+    "typical_uses": "Precision timing, GNSS",
+    "example_parts": "Abracon ASTX-H11",
+    "manufacturers": "Abracon; Epson"
+  },
+  {
+    "category": "Embedded Module",
+    "subcategory": "Wi-Fi/BLE SoC Module",
+    "component_name": "ESP32-WROOM-32",
+    "description": "Wi‑Fi + BLE microcontroller module with dual-core Xtensa.",
+    "key_params": {
+      "flash_MB": 4,
+      "ram_kB": 520,
+      "wifi": "802.11 b/g/n",
+      "ble": "BLE 4.2/5"
+    },
+    "package_types": "Module (Castellated)",
+    "pin_count": 38,
+    "mounting": "SMT",
+    "typical_uses": "IoT, prototyping",
+    "example_parts": "ESP32-WROOM-32D",
+    "manufacturers": "Espressif"
+  },
+  {
+    "category": "Embedded Module",
+    "subcategory": "GNSS Receiver",
+    "component_name": "u-blox NEO-6M",
+    "description": "GPS module for positioning and timing.",
+    "key_params": {
+      "constellations": "GPS",
+      "update_rate_Hz": 5
+    },
+    "package_types": "Module",
+    "pin_count": 18,
+    "mounting": "SMT/THT via carrier",
+    "typical_uses": "Navigation, timing",
+    "example_parts": "NEO-6M",
+    "manufacturers": "u-blox"
+  },
+  {
+    "category": "Power Source",
+    "subcategory": "Rechargeable Cell",
+    "component_name": "18650 Li-ion 3000mAh",
+    "description": "Cylindrical lithium-ion cell for energy storage.",
+    "key_params": {
+      "capacity_mAh": 3000,
+      "max_discharge_A": 10,
+      "nominal_V": 3.6
+    },
+    "package_types": "Cylindrical 18x65mm",
+    "pin_count": 2,
+    "mounting": "Cell holder/Spot weld",
+    "polarity": "Yes",
+    "typical_uses": "Power banks, robotics",
+    "example_parts": "NCR18650GA (example)",
+    "manufacturers": "Panasonic; LG; Samsung"
+  },
+  {
+    "category": "Board-Level",
+    "subcategory": "PCB",
+    "component_name": "2-Layer FR-4 PCB",
+    "description": "Printed circuit board substrate for mounting components.",
+    "key_params": {
+      "thickness_mm": 1.6,
+      "copper_oz": 1
+    },
+    "typical_uses": "All electronics assemblies",
+    "manufacturers": "JLCPCB; PCBWay; local fabs"
+  },
+  {
+    "category": "Tool/Consumable",
+    "subcategory": "Solder Wire",
+    "component_name": "Sn63/Pb37 0.5mm Leaded Solder",
+    "alt_names": "Leaded solder",
+    "description": "Eutectic solder wire for PCB assembly.",
+    "key_params": {
+      "composition": "Sn63/Pb37",
+      "flux": "No-clean",
+      "diameter_mm": 0.5
+    },
+    "typical_uses": "Hand soldering",
+    "example_parts": "Kester 44",
+    "manufacturers": "Kester; MG Chemicals"
+  },
+  {
+    "category": "Semiconductor",
+    "subcategory": "ADC",
+    "component_name": "MCP3008 10-bit ADC",
+    "description": "10-bit, 8-channel SPI ADC.",
+    "key_params": {
+      "resolution_bits": 10,
+      "channels": 8,
+      "sample_rate_ksps": 200
+    },
+    "package_types": "DIP-16; SOIC-16",
+    "pin_count": 16,
+    "mounting": "TH/SMT",
+    "interfaces": "SPI",
+    "typical_uses": "Raspberry Pi/MCU analog inputs",
+    "example_parts": "MCP3008-I/P",
+    "manufacturers": "Microchip"
+  },
+  {
+    "category": "Semiconductor",
+    "subcategory": "DAC",
+    "component_name": "MCP4725 12-bit DAC",
+    "description": "12-bit I2C DAC with EEPROM.",
+    "key_params": {
+      "resolution_bits": 12,
+      "channels": 1
+    },
+    "package_types": "SOT-23-6",
+    "pin_count": 6,
+    "mounting": "SMT",
+    "interfaces": "I2C",
+    "typical_uses": "Waveform generation, offsets",
+    "example_parts": "MCP4725A0T",
+    "manufacturers": "Microchip"
+  },
+  {
+    "category": "Semiconductor",
+    "subcategory": "Logic Level Shifter",
+    "component_name": "TXB0108",
+    "description": "8-bit auto-bidirectional voltage-level translator.",
+    "key_params": {
+      "channels": 8,
+      "voltage_low_V": "1.2–3.6",
+      "voltage_high_V": "1.65–5.5"
+    },
+    "package_types": "TSSOP-20; VQFN-20",
+    "pin_count": 20,
+    "mounting": "SMT",
+    "typical_uses": "Interfacing mixed-voltage logic",
+    "example_parts": "TXB0108PWR",
+    "manufacturers": "Texas Instruments"
+  },
+  {
+    "category": "Protection",
+    "subcategory": "ESD Protector (Array)",
+    "component_name": "ESD9M5V",
+    "description": "Low-capacitance ESD diode array for high-speed lines.",
+    "key_params": {
+      "Cj_pF": 0.4,
+      "Vrwm_V": 5
+    },
+    "package_types": "SOD-923; SOT-23",
+    "pin_count": 2,
+    "mounting": "SMT",
+    "polarity": "Yes",
+    "typical_uses": "USB/HDMI/High-speed IO protection",
+    "example_parts": "Nexperia PESD5V",
+    "manufacturers": "Nexperia; Littelfuse"
+  },
+  {
+    "category": "Timing",
+    "subcategory": "RTC",
+    "component_name": "DS3231",
+    "description": "Real-time clock with integrated TCXO and battery backup.",
+    "key_params": {
+      "accuracy_ppm": "±2 (0–40°C)"
+    },
+    "package_types": "SOIC-16; TSSOP-16; Modules",
+    "pin_count": 16,
+    "mounting": "SMT/Module",
+    "interfaces": "I2C",
+    "typical_uses": "Timekeeping, data loggers",
+    "example_parts": "DS3231SN",
+    "manufacturers": "Analog Devices (Maxim)"
+  },
+  {
+    "category": "Interconnect",
+    "subcategory": "Header",
+    "component_name": "0.1\" (2.54mm) Male Header",
+    "description": "General-purpose pin header for board connections.",
+    "key_params": {
+      "pitch_mm": 2.54,
+      "rows": 1
+    },
+    "package_types": "TH; SMT",
+    "mounting": "TH/SMT",
+    "typical_uses": "Prototyping, shields",
+    "manufacturers": "Amphenol; Samtec"
+  },
+  {
+    "category": "Power",
+    "subcategory": "Battery Charger IC",
+    "component_name": "MCP73831 Li-ion Charger",
+    "description": "Linear single-cell Li-ion battery charger.",
+    "key_params": {
+      "charge_current_A": "0.1–0.5",
+      "termination": "C/10"
+    },
+    "package_types": "SOT-23-5",
+    "pin_count": 5,
+    "mounting": "SMT",
+    "typical_uses": "Wearables, small IoT",
+    "example_parts": "MCP73831T-2ACI/OT",
+    "manufacturers": "Microchip"
+  },
+  {
+    "category": "Power",
+    "subcategory": "H-Bridge Motor Driver",
+    "component_name": "L298N",
+    "description": "Dual H-bridge motor driver IC for DC/Stepper motors.",
+    "key_params": {
+      "Vmotor_V": "5–46",
+      "Iout_A": 2
+    },
+    "package_types": "Multiwatt15; Modules",
+    "pin_count": 15,
+    "mounting": "TH/Module",
+    "typical_uses": "Robotics, motion control",
+    "example_parts": "L298N",
+    "manufacturers": "STMicroelectronics"
+  },
+  {
+    "category": "Sensor",
+    "subcategory": "Pressure Sensor",
+    "component_name": "BMP280",
+    "description": "Barometric pressure + temperature sensor.",
+    "key_params": {
+      "pressure_range_hPa": "300–1100",
+      "resolution_bits": 20
+    },
+    "package_types": "LGA-8",
+    "pin_count": 8,
+    "mounting": "SMT",
+    "interfaces": "I2C/SPI",
+    "typical_uses": "Altimeters, environment sensing",
+    "example_parts": "BMP280",
+    "manufacturers": "Bosch"
+  },
+  {
+    "category": "Optoelectronic",
+    "subcategory": "Laser Diode (Module)",
+    "component_name": "650nm 5mW Laser Module",
+    "description": "Low-power visible red laser module.",
+    "key_params": {
+      "wavelength_nm": 650,
+      "power_mW": 5
+    },
+    "package_types": "Module (12mm dia.)",
+    "pin_count": 2,
+    "mounting": "Module",
+    "polarity": "Yes",
+    "typical_uses": "Pointers, alignment",
+    "manufacturers": "Generic"
+  },
+  {
+    "category": "Interconnect",
+    "subcategory": "Barrel Jack",
+    "component_name": "DC Barrel Jack 5.5x2.1mm",
+    "description": "Common DC power connector for wall adapters.",
+    "key_params": {
+      "inner_mm": 2.1,
+      "outer_mm": 5.5
+    },
+    "package_types": "TH; SMT",
+    "pin_count": 3,
+    "mounting": "TH/SMT",
+    "polarity": "Center positive typically",
+    "typical_uses": "Consumer device power input",
+    "example_parts": "PJ-102A",
+    "manufacturers": "CUI; Kobiconn"
+  },
+  {
+    "category": "Semiconductor",
+    "subcategory": "Voltage Reference",
+    "component_name": "TL431 Programmable Shunt Ref",
+    "description": "Adjustable precision shunt reference 2.5V nominal.",
+    "key_params": {
+      "Vref_V": 2.495,
+      "Iop_mA": "1–100"
+    },
+    "package_types": "TO-92; SOT-23",
+    "pin_count": 3,
+    "mounting": "TH/SMT",
+    "typical_uses": "SMPS feedback, references",
+    "example_parts": "TL431A",
+    "manufacturers": "TI; ON; ST"
+  },
+  {
+    "category": "Semiconductor",
+    "subcategory": "Comparator",
+    "component_name": "LM393 Dual Comparator",
+    "description": "Dual voltage comparator with open-collector outputs.",
+    "key_params": {
+      "supply_V": "2–36"
+    },
+    "package_types": "SOIC-8; DIP-8; TSSOP-8",
+    "pin_count": 8,
+    "mounting": "TH/SMT",
+    "typical_uses": "Threshold detection, oscillators",
+    "example_parts": "LM393",
+    "manufacturers": "TI; ST; Onsemi"
+  },
+  {
+    "category": "Semiconductor",
+    "subcategory": "Regulator (Switching)",
+    "component_name": "MP1584EN Buck",
+    "description": "Synchronous buck regulator IC up to 3A with high efficiency.",
+    "key_params": {
+      "Vin_V": "4.5–28",
+      "Iout_A": 3,
+      "f_sw_kHz": 1400
+    },
+    "package_types": "SOIC-8 (EP); Modules",
+    "pin_count": 8,
+    "mounting": "SMT/Module",
+    "typical_uses": "Compact buck converters",
+    "example_parts": "MP1584EN",
+    "manufacturers": "MPS"
+  },
+  {
+    "category": "Sensor",
+    "subcategory": "Gyroscope",
+    "component_name": "L3G4200D",
+    "description": "3-axis MEMS gyroscope.",
+    "key_params": {
+      "range_dps": "±250/500/2000",
+      "odr_Hz": "100–800"
+    },
+    "package_types": "LGA-16",
+    "pin_count": 16,
+    "mounting": "SMT",
+    "interfaces": "I2C/SPI",
+    "typical_uses": "IMUs, robotics",
+    "example_parts": "L3G4200D",
+    "manufacturers": "STMicroelectronics"
+  },
+  {
+    "category": "Semiconductor",
+    "subcategory": "H-Bridge Driver (Modern)",
+    "component_name": "DRV8871",
+    "description": "H-bridge motor driver with current regulation.",
+    "key_params": {
+      "Vmotor_V": "6.5–45",
+      "Iout_A": 3.6
+    },
+    "package_types": "HSOP-8 (EP)",
+    "pin_count": 8,
+    "mounting": "SMT",
+    "typical_uses": "Motors/solenoids",
+    "example_parts": "DRV8871",
+    "manufacturers": "Texas Instruments"
+  },
+  {
+    "category": "Embedded Module",
+    "subcategory": "LoRa Transceiver Module",
+    "component_name": "RFM95W 868/915MHz",
+    "description": "LoRa long-range, low-power transceiver module.",
+    "key_params": {
+      "freq_MHz": "868/915",
+      "modulation": "LoRa",
+      "link_budget_dB": 168
+    },
+    "package_types": "Module (Castellated)",
+    "pin_count": 16,
+    "mounting": "SMT",
+    "typical_uses": "IoT telemetry, sensors",
+    "example_parts": "RFM95W-915S2",
+    "manufacturers": "HOPERF; Semtech (chip)"
+  }
+]
